@@ -22,4 +22,12 @@ public class DashboardScreen {
 
     public static final Target BOTON_MENU =
             Target.the("botón del menú lateral").located(By.id(PAQUETE + "btn_menu"));
+    public static final Target BOTON_MOVIMIENTOS =
+            Target.the("acceso rápido a movimientos").located(By.id(PAQUETE + "btn_movimientos"));
+
+    public static final Target BOTON_PERFIL =
+            Target.the("acceso al menú lateral: Perfil").located(By.id(PAQUETE + "btn_nav_perfil"));
+
+    public static final Target BOTON_TRANSFERENCIAS =
+            Target.the("acceso a Transferencias").located(By.id(PAQUETE + "btn_transferir"));
 }
